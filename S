@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sonam | Portfolio</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js"></script>
+</head>
+<body>
+
+<header>
+<h1>Sonam Kumari</h1>
+<p>Diploma CSE Student | Web Developer</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I am a Computer Science student passionate about web development and programming.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>C Programming</li>
+<li>Python</li>
+<li>Java</li>
+</ul>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<p>✔ Student Portfolio Website</p>
+<p>✔ Notes Management Website</p>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<form onsubmit="return validate()">
+<input type="text" id="name" placeholder="Your Name"><br><br>
+<input type="email" id="email" placeholder="Your Email"><br><br>
+<textarea placeholder="Your Message"></textarea><br><br>
+<button type="submit">Send</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 Sonam Kumari</p>
+</footer>
+
+</body>
+</html>
